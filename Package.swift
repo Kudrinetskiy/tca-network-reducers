@@ -18,7 +18,10 @@ let package = Package(
             targets: ["TCANetworkReducers"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/Incetro/TCA", .branch("main"))
+        .package(
+            url: "https://github.com/Kudrinetskiy/TCA.git",
+            .revision("ad66a400df0e00e3d58b1317a6503f19ed734f02")
+        )
     ],
     targets: [
         // Targets are the basic building blocks of a package. A target can define a module or a test suite.
