@@ -20,7 +20,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/Kudrinetskiy/TCA.git",
-            .revision("b95388a099c80b2cf7d8d623f117072036bf68f7")
+            .revision("dd396ccf1ddcf0476594ef03ef57cd3830cc923e")
         )
     ],
     targets: [
